@@ -42,7 +42,14 @@ index on [id, state]
 | site_id     | integer   | not null, foreign key |
 | capacity    | integer   | not null              |
 | created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |column name	data type	details
+id	integer	not null, primary key
+first_name	string	not null
+last_name	string	not null
+email_address	string	not null, unique
+password_digest	string	not null
+session_token	string	not null, unique
+timestamps	datetime	not null
 
 * details *
 index on [id, site_id]
