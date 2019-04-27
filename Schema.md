@@ -68,6 +68,7 @@
 | `group_size` | integer   | not null, foreign key, indexed |
 | `start_date`  | date      | not null                       |
 | `end_date`    | date      | not null                       |
+| `approved`    | boolean      | not null, default: false                       |
 | `reviewed`    | boolean   | not null, default: false       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
