@@ -54,7 +54,7 @@
 | `user_id`     | integer   | not null, foreign key, indexed |
 | `site_id`     | integer   | not null, foreign key, indexed |
 | `spot_id`    | integer   | not null, foreign key, indexed |
-| `group_size` | integer   | not null, foreign key |
+| `group_size` | integer   | not null |
 | `start_date`  | date      | not null                       |
 | `end_date`    | date      | not null                       |
 | `approved`    | boolean      | not null, default: false                       |
