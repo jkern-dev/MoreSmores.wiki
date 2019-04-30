@@ -28,8 +28,7 @@
 | `state`             | string    | not null                       |
 | `profile_photo_url` | string    | not null                       |
 
-* `host_id` will reference a user which owns the site
-* Site will belong_to a User
+* `host_id` references `users`
 
 ### `spots`
 
