@@ -1,5 +1,5 @@
 Welcome to the hipcamp wiki!
 
-Link to Clone Placeholder!
+Link to Clone [Placeholder](#)!
 
 
