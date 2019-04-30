@@ -46,9 +46,6 @@
 
 * `user_id` will reference the user creating a booking
 * `site_id` will reference the site that booking is for
-* booking will belong_to a site
-* booking will belong_to a spot
-* booking will belong_to a user
 
 ### `reviews`
 
@@ -64,6 +61,3 @@
 
 * `user_id` will reference the user creating a review
 * `site_id` will reference the site the review is for
-* review will belong_to a user
-* review will belong_to a site
-* review will belong_to a booking
