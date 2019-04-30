@@ -1,6 +1,6 @@
 * `Root`
-  * `App`
-    * `Header`
+  * App
+    * Header
     * (content component)
     * `Footer`
 
