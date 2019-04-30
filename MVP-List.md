@@ -1,25 +1,20 @@
-### 1. New Account Creation / login / demo login 
-* Completion Date 5/1/19
-### 2. Production Read Me
-* Completion Date 5/10/19
-### 3. Hosting on Heroku
-* Completion Date 5/3/19
-### 4. Spots
+### 1. User Auth (5/1/19)
+* Allow users to sign up & log in to their accounts
+### 2. Hosting on Heroku (5/1/19)
+### 3. Spots (5/3/19)
 * Create new spot
 * Edit spot
 * Completion Date 5/3/19
-### 5. Bookings 
+### 4. Bookings (5/6/19)
 * Create new booking
 * Update booking 
-* Completion Date 5/6/19
-### 6. Spots Search
-* Search for spots with availability
-* Search for spots by location
-* Completion Date 5/9/19
-### 7. Reviews 
+### 6. Reviews (5/7/19)
 * User can review a spot
 * User can edit a review
-* Completion Date 5/7/19
+### 7. Spots Search (5/9/19)
+* Search for spots with availability
+* Search for spots by location
+### 7. Production Read Me (5/10/19)
 
 
 
