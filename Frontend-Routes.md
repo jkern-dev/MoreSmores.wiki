@@ -2,7 +2,7 @@
   * App
     * Header
     * (content component)
-    * `Footer`
+    * Footer
 
 Following routes will be defined in `App` and render between `NavBar` and `Footer`.
 
