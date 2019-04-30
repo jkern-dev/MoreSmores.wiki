@@ -28,7 +28,7 @@
 | `state`             | string    | not null                       |
 | `profile_photo_url` | string    | not null                       |
 
-* host_id will reference a user which owns the site
+* `host_id` will reference a user which owns the site
 * Site will belong_to a User
 
 ### `spots`
@@ -41,9 +41,9 @@
 | `capacity`   | integer   | not null                       |
 
 
-* site_id will reference a site which the spot is from
+* `site_id` will reference a site which the spot is from
 * spot will belong_to a site
-* host_id will reference a user which owns the spot
+* `host_id` will reference a user which owns the spot
 
 
 ### `bookings`
@@ -60,9 +60,9 @@
 | `approved`    | boolean      | not null, default: false                       |
 | `reviewed`    | boolean   | not null, default: false       |
 
-* user_id will reference the user creating a booking
-* site_id will reference the site that booking is for
-* spot_id will reference the spot within a site the booking is for
+* `user_id` will reference the user creating a booking
+* `site_id` will reference the site that booking is for
+* `spot_id` will reference the spot within a site the booking is for
 * booking will belong_to a site
 * booking will belong_to a spot
 * booking will belong_to a user
@@ -79,8 +79,8 @@
 | `title`       | string    | not null                       |
 | `body`        | text      | not null                       |
 
-* user_id will reference the user creating a review
-* site_id will reference the site the review is for
+* `user_id` will reference the user creating a review
+* `site_id` will reference the site the review is for
 * review will belong_to a user
 * review will belong_to a site
 * review will belong_to a booking
