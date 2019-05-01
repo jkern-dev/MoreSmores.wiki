@@ -5,105 +5,77 @@
                 id: 1,
                 host_id: 1,
                 name: 'Yosemite 1'
-                rv_allowed: false,
-                pet_allowed: true,
-                bike_activity: true,
-                hike_activity: true,
-                lat: 37.751428,
-                long: -119.538031,
+                rvAllowed: false,
+                petAllowed: true,
+                bikeActivity: true,
+                hikeActivity: true,
+                latitude: 37.751428,
+                longitude: -119.538031,
                 state: 'CA',
-                profile_photo_url: 'https://www.yosemite.com/wp-content/uploads/2016/04/Yosemite-Creek-Campground.png'
+                profilePhotoUrl: 'https://www.yosemite.com/wp-content/uploads/2016/04/Yosemite-Creek-Campground.png'
             },
             2: {
                 id: 2,
-                host_id: 2,
+                hostId: 2,
                 name: 'SC 1',
-                rv_allowed: true,
-                pet_allowed: true,
-                bike_activity: true,
-                hike_activity: true,
-                lat: 36.385839,
-                long: -118.332244,
+                rvAllowed: true,
+                petAllowed: true,
+                bikeActivity: true,
+                hikeActivity: true,
+                latitude: 36.385839,
+                longitude: -118.332244,
                 state: 'CA',
-                profile_photo_url: 'https://www.savetheredwoods.org/wp-content/uploads/Protect_SCMOG_large_Portola_PVescia8346.jpg'
-            }
-        },
-        spots: {
-            1: {
-                id: 1,
-                site_id: 1,
-                host_id: 1,
-                capacity: 4
-            },
-            2: {
-                id: 2,
-                site_id: 1,
-                host_id: 1.
-                capacity: 2
-            },
-            3: {
-                id: 3,
-                site_id: 2,
-                host_id: 2,
-                capacity: 2
-            },
-            4: {
-                id: 4,
-                site_id: 2,
-                host_id: 2,
-                capacity: 6
+                profilePhotoUrl: 'https://www.savetheredwoods.org/wp-content/uploads/Protect_SCMOG_large_Portola_PVescia8346.jpg'
             }
         },
         users: {
             1: {
                 id: 1,
-                first_name: 'Ryan',
-                last_name: 'Howard',
+                firstName: 'Ryan',
+                lastName: 'Howard',
                 email: 'r_dog@gmail.com',
-                zip_code: 80231,
+                zipCode: 80231,
                 state: 'CA'
             },
             2: {
                 id: 2,
-                first_name: 'Kyle',
-                last_name: 'Jameson',
+                firstName: 'Kyle',
+                lastName: 'Jameson',
                 email: 'kj@gmail.com',
-                zip_code: 80222,
+                zipCode: 80222,
                 state: 'CA'
             },
             3: {
                 id: 3,
-                first_name: 'Shai',
-                last_name: 'Bruhis',
+                firstName: 'Shai',
+                lastName: 'Bruhis',
                 email: 'sbru@gmail.com',
-                zip_code: 94303,
+                zipCode: 94303,
                 state: 'CA'
             },
             4: {
                 id: 4,
-                first_name: 'Diana',
-                last_name: 'Wise',
+                firstName: 'Diana',
+                lastName: 'Wise',
                 email: 'dwise@gmail.com',
-                zip_code: 94304,
+                zipCode: 94304,
                 state: 'CA'
             }
         },
         bookings: {
             1: {
                 id: 1,
-                user_id: 3,
-                site_id: 2,
-                spot_id: 4,
-                group_size: 5,
+                userId: 3,
+                siteId: 2,
+                groupSize: 5,
                 approved: true,
                 reviewed: true
             },
             2: {
                 id: 2,
-                user_id: 4,
-                site_id: 1,
-                spot_id: 2,
-                group_size: 1,
+                userId: 4,
+                siteId: 1,
+                groupSize: 1,
                 approved: false,
                 reviewed: false
             }
@@ -111,9 +83,8 @@
         reviews: {
             1: {
                 id: 1,
-                user_id: 3,
-                spot_id: 4,
-                site_id: 2,
+                userId: 3,
+                siteId: 2,
                 stars: 5,
                 title: 'Great stay!',
                 body: 'I had a great time at this site!'
