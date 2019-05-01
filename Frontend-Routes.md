@@ -19,7 +19,7 @@ Following routes will be defined in `App` and render between `NavBar` and `Foote
     * SiteIndexItem
 * `/sites/:siteId`
   * SiteShow
-  * `ReviewIndex`
+  * ReviewIndex
     * ReviewItem
 * `/sites/new`
   * SiteForm
