@@ -7,41 +7,29 @@
 Following routes will be defined in `App` and render between `NavBar` and `Footer`.
 
 * `/`
-  * `HipCamp`
+  * HipCamp
 * `/login`
-  * `LoginForm`
+  * LoginForm
 * `/signup`
-  * `SignupForm`
-* `/users/:userId`
-  * `ProfileComponent`
+  * SignupForm
 * `/users/:userId/edit`
-  * `SignupForm`
-* `/tentfind`
-  * `SiteIndex`
-    * `SiteIndexItem`
-* `/tentfind/:siteId`
-  * `SiteShow`
+  * SignupForm
+* `/sites`
+  * SiteIndex
+    * SiteIndexItem
+* `/sites/:siteId`
+  * SiteShow
   * `ReviewIndex`
-    * `ReviewItem`
-* `/tentcreate/new`
-  * `SiteForm`
-* `/tentfind/:siteId/edit`
-  * `SiteForm`
-* `/tentcreate/:siteId/new`
-  * `SpotForm`
-* `/tentcreate/:siteId/:spotId/edit`
-  * `SpotForm`
-* `/tentfind/:siteId/edit`
-  * `SiteForm`
+    * ReviewItem
+* `/sites/new`
+  * SiteForm
+* `/sites/:siteId/edit`
+  * SiteForm
 * `/booking`
-  * `BookingForm` 
+  * BookingForm
 * `/booking/:bookingId`
-  * `BookingDetail`
+  * BookingDetail
 * `/booking/:bookingId/review`
-  * `ReviewForm`
+  * ReviewForm
 * `/booking/:bookingId/review/:reviewId/edit`
-  * `ReviewForm`
-
- 
-
-
+  * ReviewForm
