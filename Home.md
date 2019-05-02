@@ -1,6 +1,6 @@
 Welcome to the hipcamp wiki!
 
-Link to Clone [Placeholder](https://moresmores.herokuapp.com/#/)!
+Link to Clone [MoreS'mores](https://moresmores.herokuapp.com/#/)!
 
 * [Backend Routes](https://github.com/jkern-dev/hipcamp/wiki/Backend-Routes)
 * [Frontend Routes](https://github.com/jkern-dev/hipcamp/wiki/Frontend-Routes)
