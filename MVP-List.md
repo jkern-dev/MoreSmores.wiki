@@ -4,7 +4,6 @@
 ### 3. Spots (5/3/19)
 * Create new spot
 * Edit spot
-* Completion Date 5/3/19
 ### 4. Bookings (5/6/19)
 * Create new booking
 * Update booking 
